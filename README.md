@@ -37,9 +37,8 @@
 <img width="1080" height="555" alt="image" src="https://github.com/user-attachments/assets/f2f5fbd9-010d-480e-8ea1-e664a57cf24f" />
 <img width="1280" height="895" alt="image" src="https://github.com/user-attachments/assets/00d91a8a-9b29-4540-b4c6-1e88e3508a28" />
 
-
-### Name: SAI CHARAN TEJA THIPPISETTY
-### Register Number: 26006629
-
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
+
+ NAME : SAI CHARAN TEJA THIPPISETTY
+ REFERENCE NUMBER : 26006629
